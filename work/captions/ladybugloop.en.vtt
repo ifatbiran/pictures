@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.360
+LadyBugLoop
+
+2
+00:00:03.320 --> 00:00:05.000
+My testers don't write bug reports.
+
+3
+00:00:05.220 --> 00:00:07.120
+They tap the ladybug,
+and say what's wrong.
+
+4
+00:00:07.850 --> 00:00:10.310
+Sofia tapped Check...
+and nothing happened.
+
+5
+00:00:10.950 --> 00:00:13.010
+She expected a sign:
+right or wrong.
+
+6
+00:00:13.330 --> 00:00:14.370
+Not a crash screen.
+
+7
+00:00:15.250 --> 00:00:16.390
+So she taps the ladybug.
+
+8
+00:00:16.850 --> 00:00:18.670
+The last 60 seconds are
+already captured,
+
+9
+00:00:19.090 --> 00:00:21.550
+and she can also record her steps,
+up to three minutes.
+
+10
+00:00:22.010 --> 00:00:24.290
+She says what happened and circles
+it on a screenshot.
+
+11
+00:00:24.810 --> 00:00:25.810
+Nothing to attach.
+
+12
+00:00:27.020 --> 00:00:28.560
+Then the agent talks it through
+with her,
+
+13
+00:00:28.860 --> 00:00:30.120
+by voice or text.
+
+14
+00:00:31.590 --> 00:00:33.070
+Her report lands in the dashboard:
+
+15
+00:00:33.370 --> 00:00:35.390
+the repro,
+the screenshot she circled,
+
+16
+00:00:35.610 --> 00:00:36.830
+the console, and the network.
+
+17
+00:00:37.470 --> 00:00:39.050
+Minutes later, it's a GitHub issue:
+
+18
+00:00:39.430 --> 00:00:41.630
+her words, the exact error:
+checkAnswer,
+
+19
+00:00:41.870 --> 00:00:43.590
+file and line, and her answer.
+
+20
+00:00:44.460 --> 00:00:45.840
+Other tools wait for a crash.
+
+21
+00:00:46.180 --> 00:00:48.140
+Only a person can tell you
+the answer was wrong.
+
+22
+00:00:48.790 --> 00:00:51.690
+With bugloop.studio,
+the AI fixer takes over.
+
+23
+00:00:52.250 --> 00:00:54.390
+An agent reads the report,
+reproduces it,
+
+24
+00:00:54.670 --> 00:00:56.630
+writes the fix,
+and opens a pull request.
+
+25
+00:00:57.660 --> 00:00:58.660
+It never merges.
+
+26
+00:00:58.750 --> 00:01:00.910
+A person reviews the change,
+and decides.
+
+27
+00:01:01.660 --> 00:01:03.230
+Same tester.
+Same question.
+
+28
+00:01:03.510 --> 00:01:05.330
+Same answer,
+and now it says Correct.
+
+29
+00:01:06.180 --> 00:01:08.140
+End to end: from the tester
+who found it,
+
+30
+00:01:08.360 --> 00:01:10.320
+to the same exercise
+passing on the fix.
+
+31
+00:01:11.360 --> 00:01:13.670
+And it's autonomous: from the tap
+to the pull request,
+
+32
+00:01:13.880 --> 00:01:14.880
+it runs by itself.
+
+33
+00:01:15.530 --> 00:01:16.950
+The dashboard keeps the evidence,
+
+34
+00:01:17.140 --> 00:01:19.190
+and Telegram rings you
+when a report arrives.
+
+35
+00:01:21.200 --> 00:01:23.220
+I run it on my own apps every day.
+
+36
+00:01:24.200 --> 00:01:25.200
+You should try it too.
